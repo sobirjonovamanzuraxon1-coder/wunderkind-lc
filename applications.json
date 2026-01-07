@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1766774001762,
+    "name": "maxmudov s",
+    "email": "tes@example.com",
+    "phone": "+998 77 009 34 11",
+    "course": "business",
+    "message": "",
+    "createdAt": "2025-12-26T18:33:21.762Z",
+    "status": "new"
+  },
+  {
+    "id": 1766774220129,
+    "name": "maxmudov s",
+    "email": "tes@example.com",
+    "phone": "+998 77 264 34 11",
+    "course": "cefr",
+    "message": "",
+    "createdAt": "2025-12-26T18:37:00.129Z",
+    "status": "new"
+  },
+  {
+    "id": 1766775634951,
+    "name": "testuser",
+    "email": "test@example.com",
+    "phone": "+998 77 009 34 11",
+    "course": "ielts",
+    "message": "",
+    "createdAt": "2025-12-26T19:00:34.951Z",
+    "status": "new"
+  },
+  {
+    "id": 1766776365163,
+    "name": "testuser",
+    "email": "test@example.com",
+    "phone": "+998 77 264 34 11",
+    "course": "cefr",
+    "message": "",
+    "createdAt": "2025-12-26T19:12:45.163Z",
+    "status": "new"
+  },
+  {
+    "id": 1766776755564,
+    "name": "testuser",
+    "email": "test@example.com",
+    "phone": "+998 77 009 34 11",
+    "course": "business",
+    "message": "",
+    "createdAt": "2025-12-26T19:19:15.564Z",
+    "status": "new"
+  },
+  {
+    "id": 1766776776332,
+    "name": "testuser",
+    "email": "test@example.com",
+    "phone": "90 851 85 82",
+    "course": "cefr",
+    "message": "",
+    "createdAt": "2025-12-26T19:19:36.332Z",
+    "status": "new"
+  },
+  {
+    "id": 1766777197015,
+    "name": "testuser",
+    "email": "test@example.com",
+    "phone": "+998 77 264 34 11",
+    "course": "ielts",
+    "message": "",
+    "createdAt": "2025-12-26T19:26:37.015Z",
+    "status": "new"
+  },
+  {
+    "id": 1766778441144,
+    "name": "testuser",
+    "email": "test@example.com",
+    "phone": "+998 77 264 34 11",
+    "course": "cefr",
+    "message": "",
+    "createdAt": "2025-12-26T19:47:21.144Z",
+    "status": "new"
+  },
+  {
+    "id": 1766808293495,
+    "name": "elshodbek rahmonov",
+    "email": "test@example.com",
+    "phone": "+998 77 264 34 11",
+    "course": "business",
+    "message": "hi",
+    "createdAt": "2025-12-27T04:04:53.495Z",
+    "status": "new"
+  },
+  {
+    "id": 1767785112976,
+    "name": "testuser",
+    "email": "test@example.com",
+    "phone": "+998 77 009 34 11",
+    "course": "ielts",
+    "message": "",
+    "createdAt": "2026-01-07T11:25:12.976Z",
+    "status": "new"
+  }
+]

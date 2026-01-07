@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WUNDERKIND LC - English Excellence. Exam Success.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Initialize language immediately -->
+    <script>
+        // Load language from localStorage immediately
+        (function() {
+            const savedLang = localStorage.getItem('wunderkind-lang') || 'en';
+            document.documentElement.lang = savedLang;
+            
+            // Apply language immediately to prevent flash
+            const translations = {
+                en: {
+                    'nav-home': 'Home',
+                    'nav-about': 'About',
+                    'nav-courses': 'Courses',
+                    'nav-teachers': 'Teachers',
+                    'nav-results': 'Results',
+                    'nav-register': 'Register',
+                    'nav-login': 'Login',
+                    'hero-title': 'WUNDERKIND LC – English Excellence. Exam Success.',
+                    'hero-subtitle': 'Master English for CEFR National Certificate, IELTS, and international success',
+                    'hero-cta': 'Start Your Journey'
+                },
+                uz: {
+                    'nav-home': 'Bosh sahifa',
+                    'nav-about': 'Biz haqimizda',
+                    'nav-courses': 'Kurslar',
+                    'nav-teachers': "O'qituvchilar",
+                    'nav-results': 'Natijalar',
+                    'nav-register': "Ro'yxatdan o'tish",
+                    'nav-login': 'Kirish',
+                    'hero-title': 'WUNDERKIND LC – Ingliz tili mukammalligi. Imtihon muvaffaqiyati.',
+                    'hero-subtitle': 'CEFR Milliy sertifikati, IELTS va xalqaro muvaffaqiyat uchun ingliz tilini o\'zlashtiring',
+                    'hero-cta': 'Safarini boshlang'
+                }
+            };
+            
+            // Apply initial translations
+            document.addEventListener('DOMContentLoaded', function() {
+                setTimeout(() => {
+                    document.querySelectorAll('[data-key]').forEach(element => {
+                        const key = element.dataset.key;
+                        if (translations[savedLang] && translations[savedLang][key]) {
+                            element.textContent = translations[savedLang][key];
+                        }
+                    });
+                }, 100);
+            });
+        })();
+    </script>
+</head>
+<body>
+    <!-- Debug Button -->
+    <button id="debugButton" style="position: fixed; bottom: 20px; left: 20px; z-index: 9999; padding: 10px 20px; background: #ff6b6b; color: white; border: none; border-radius: 5px; font-weight: bold; display: none;">
+        🐛 DEBUG
+    </button>
+
+    <!-- Header with Language Switcher -->
+    <header class="main-header">
+        <div class="header-top">
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="uz">UZ</button>
+            </div>
+        </div>
+        
+        <div class="header-container">
+            <div class="logo-container">
+                <div class="logo-emblem">
+                    <div class="shield-shape">
+                        <div class="eagle-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                    </div>
+                </div>
+                <h1 class="brand-name">WUNDERKIND <span>LC</span></h1>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home" class="nav-link" data-key="nav-home">Home</a></li>
+                    <li><a href="#courses" class="nav-link" data-key="nav-courses">Courses</a></li>
+                    <li><a href="#teachers" class="nav-link" data-key="nav-teachers">Teachers</a></li>
+                    <li><a href="#application" class="nav-link" data-key="nav-register">Apply Now</a></li>
+                    <!-- LOGIN BUTTON - Shows when not logged in -->
+                    <li>
+                        <button id="openLoginModal" class="nav-link btn-login" data-key="nav-login">
+                            <i class="fas fa-user"></i> Login
+                        </button>
+                    </li>
+                    <!-- PROFILE DROPDOWN PLACEHOLDER - Shows when logged in -->
+                    <li class="profile-placeholder"></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content - CLEAN MARKETING SITE -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h2 class="hero-title" data-key="hero-title">WUNDERKIND LC – English Excellence. Exam Success.</h2>
+                    <p class="hero-subtitle" data-key="hero-subtitle">Master English for CEFR National Certificate, IELTS, and international success</p>
+                    <button class="cta-button" id="startJourneyBtn" data-key="hero-cta">Start Your Journey</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div class="section-header">
+                <h2 class="section-title" data-key="features-title">Why Choose WUNDERKIND?</h2>
+                <p class="section-subtitle" data-key="features-subtitle">Our structured approach delivers proven English exam results</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 data-key="feature1-title">CEFR Certified</h3>
+                    <p data-key="feature1-text">Official preparation for CEFR National Certificate with 98% pass rate.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3 data-key="feature2-title">IELTS Excellence</h3>
+                    <p data-key="feature2-text">Average IELTS score of 7.5 among our students, with 32% achieving 8.0+.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 data-key="feature3-title">Native & Certified Teachers</h3>
+                    <p data-key="feature3-text">CELTA/DELTA certified instructors with exam-specific expertise.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <h3 class="stat-number">2,140+</h3>
+                    <p class="stat-label" data-key="stat-students">Successful Students</p>
+                </div>
+                
+                <div class="stat-item">
+                    <h3 class="stat-number">98%</h3>
+                    <p class="stat-label" data-key="stat-cefr-pass">CEFR Pass Rate</p>
+                </div>
+                
+                <div class="stat-item">
+                    <h3 class="stat-number">7.5</h3>
+                    <p class="stat-label" data-key="stat-ielts-avg">Avg IELTS Score</p>
+                </div>
+                
+                <div class="stat-item">
+                    <h3 class="stat-number">14</h3>
+                    <p class="stat-label" data-key="stat-years">Years Excellence</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="courses-section">
+            <div class="section-header">
+                <h2 class="section-title" data-key="courses-title">Exam Preparation Courses</h2>
+                <p class="section-subtitle" data-key="courses-subtitle">Structured programs designed for specific exam success</p>
+            </div>
+            
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-badge cefr-badge" data-key="badge-cefr">CEFR</div>
+                    <h3 class="course-title" data-key="course1-title">CEFR A1-B2 Preparation</h3>
+                    <p class="course-description" data-key="course1-desc">Complete preparation for CEFR National Certificate exams from Beginner to Upper-Intermediate.</p>
+                    <div class="exam-focus">
+                        <span class="exam-tag" data-key="exam-speaking">Speaking</span>
+                        <span class="exam-tag" data-key="exam-writing">Writing</span>
+                        <span class="exam-tag" data-key="exam-listening">Listening</span>
+                        <span class="exam-tag" data-key="exam-reading">Reading</span>
+                    </div>
+                    <div class="course-details">
+                        <div class="course-detail">
+                            <i class="far fa-clock"></i>
+                            <span>4 months</span>
+                        </div>
+                        <div class="course-detail">
+                            <i class="fas fa-user-friends"></i>
+                            <span data-key="size-small">Small Groups</span>
+                        </div>
+                        <div class="course-detail">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>$520</span>
+                        </div>
+                    </div>
+                    <button class="course-apply-btn" data-course="cefr">Apply Now</button>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-badge ielts-badge" data-key="badge-ielts">IELTS</div>
+                    <h3 class="course-title" data-key="course2-title">IELTS Intensive (6.5+ Guarantee)</h3>
+                    <p class="course-description" data-key="course2-desc">Comprehensive IELTS preparation with score guarantee. Focus on all four test components.</p>
+                    <div class="exam-focus">
+                        <span class="exam-tag" data-key="exam-speaking">Speaking</span>
+                        <span class="exam-tag" data-key="exam-writing">Writing</span>
+                        <span class="exam-tag" data-key="exam-listening">Listening</span>
+                        <span class="exam-tag" data-key="exam-reading">Reading</span>
+                    </div>
+                    <div class="course-details">
+                        <div class="course-detail">
+                            <i class="far fa-clock"></i>
+                            <span>3 months</span>
+                        </div>
+                        <div class="course-detail">
+                            <i class="fas fa-user-friends"></i>
+                            <span data-key="size-private">Private/Small</span>
+                        </div>
+                        <div class="course-detail">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>$780</span>
+                        </div>
+                    </div>
+                    <button class="course-apply-btn" data-course="ielts">Apply Now</button>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-badge advanced-badge" data-key="badge-advanced">ADVANCED</div>
+                    <h3 class="course-title" data-key="course3-title">Business English & C1 Proficiency</h3>
+                    <p class="course-description" data-key="course3-desc">Advanced English for professional contexts and CEFR C1 Certificate preparation.</p>
+                    <div class="exam-focus">
+                        <span class="exam-tag" data-key="exam-presentation">Presentation</span>
+                        <span class="exam-tag" data-key="exam-negotiation">Negotiation</span>
+                        <span class="exam-tag" data-key="exam-writing">Writing</span>
+                        <span class="exam-tag" data-key="exam-vocabulary">Vocabulary</span>
+                    </div>
+                    <div class="course-details">
+                        <div class="course-detail">
+                            <i class="far fa-clock"></i>
+                            <span>6 months</span>
+                        </div>
+                        <div class="course-detail">
+                            <i class="fas fa-user-friends"></i>
+                            <span data-key="size-corporate">Corporate</span>
+                        </div>
+                        <div class="course-detail">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>$950</span>
+                        </div>
+                    </div>
+                    <button class="course-apply-btn" data-course="business">Apply Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teachers Section -->
+        <section id="teachers" class="teacher-section">
+            <div class="section-header">
+                <h2 class="section-title" data-key="teachers-title">Our Certified Instructors</h2>
+                <p class="section-subtitle" data-key="teachers-subtitle">Expert teachers with proven exam preparation success</p>
+            </div>
+            
+            <div class="teachers-grid">
+                <div class="teacher-card">
+                    <div class="teacher-photo">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>James Wilson</h3>
+                    <p class="teacher-title" data-key="teacher1-title">IELTS Specialist</p>
+                    <p class="teacher-qualifications">CELTA, DELTA, 12 years experience</p>
+                    <div class="teacher-stats">
+                        <div class="teacher-stat">
+                            <span class="stat-value">8.2</span>
+                            <span class="stat-label" data-key="stat-avg-score">Avg Student Score</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="teacher-card">
+                    <div class="teacher-photo">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Sarah Johnson</h3>
+                    <p class="teacher-title" data-key="teacher2-title">CEFR Examiner</p>
+                    <p class="teacher-qualifications">MA Linguistics, Certified Examiner</p>
+                    <div class="teacher-stats">
+                        <div class="teacher-stat">
+                            <span class="stat-value">99%</span>
+                            <span class="stat-label" data-key="stat-pass-rate">Pass Rate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="teacher-card">
+                    <div class="teacher-photo">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Michael Chen</h3>
+                    <p class="teacher-title" data-key="teacher3-title">Speaking Coach</p>
+                    <p class="teacher-qualifications">Native Speaker, 8 years coaching</p>
+                    <div class="teacher-stats">
+                        <div class="teacher-stat">
+                            <span class="stat-value">7.8</span>
+                            <span class="stat-label" data-key="stat-speaking-avg">Avg Speaking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== STUDENT ACCOUNT CREATION SECTION (HIDDEN WHEN LOGGED IN) ========== -->
+        <section id="account" class="account-section">
+            <div class="section-header">
+                <h2 class="section-title" data-key="account-title">Create Student Account</h2>
+                <p class="section-subtitle" data-key="account-subtitle">Register for WUNDERKIND Portal Access</p>
+            </div>
+            
+            <div class="account-container">
+                <form id="registerForm" class="account-form" action="javascript:void(0);">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="registerName" data-key="form-fullname">Full Name *</label>
+                            <input type="text" id="registerName" name="name" required placeholder="Alex Johnson">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="registerEmail" data-key="form-email">Email Address *</label>
+                            <input type="email" id="registerEmail" name="email" required placeholder="alex@example.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="registerPassword">Password *</label>
+                            <input type="password" id="registerPassword" name="password" required minlength="6" placeholder="At least 6 characters">
+                            <div class="password-requirements">
+                                <small>Minimum 6 characters</small>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="registerConfirmPassword">Confirm Password *</label>
+                            <input type="password" id="registerConfirmPassword" name="confirmPassword" required placeholder="Re-enter your password">
+                            <div class="form-error" id="passwordMatchError"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="termsAgreement" name="terms" required>
+                        <label for="termsAgreement">
+                            <span data-key="terms-text">I agree to the</span>
+                            <a href="#" data-key="terms-link">Terms & Conditions</a>
+                        </label>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="submit-button" id="registerButton">
+                            <span data-key="btn-create-account">Create Account</span>
+                            <div class="spinner" id="registerSpinner" style="display: none;"></div>
+                        </button>
+                        
+                        <div class="form-footer">
+                            <p data-key="login-prompt">Already have an account? 
+                                <a href="#" class="login-link" id="switchToLogin">Login here</a>
+                            </p>
+                        </div>
+                        
+                        <div id="registerMessage" class="message"></div>
+                    </div>
+                </form>
+                
+                <div class="account-benefits">
+                    <h3 data-key="benefits-title">Portal Benefits:</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> <span data-key="benefit1">Track your progress</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-key="benefit2">Access study materials</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-key="benefit3">View attendance records</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-key="benefit4">Communicate with teachers</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-key="benefit5">Schedule practice tests</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== COURSE APPLICATION SECTION ========== -->
+        <section id="application" class="application-section">
+            <div class="section-header">
+                <h2 class="section-title" data-key="apply-title">Apply for Course Consultation</h2>
+                <p class="section-subtitle" data-key="apply-subtitle">Get personalized guidance for your English learning journey</p>
+            </div>
+            
+            <div class="application-container">
+                <form id="consultationForm" class="consultation-form" onsubmit="return false;">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="applyName" data-key="form-fullname">Full Name *</label>
+                            <input type="text" id="applyName" name="name" required placeholder="Alex Johnson">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="applyPhone" data-key="form-phone">Phone Number *</label>
+                            <input type="tel" id="applyPhone" name="phone" required placeholder="+998 90 123 4567">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="applyEmail" data-key="form-email">Email Address *</label>
+                            <input type="email" id="applyEmail" name="email" required placeholder="alex@example.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="applyCourse" data-key="form-course">Course Interest *</label>
+                            <select id="applyCourse" name="course" required>
+                                <option value="" data-key="option-select">Select a course</option>
+                                <option value="cefr" data-key="option-cefr">CEFR Preparation</option>
+                                <option value="ielts" data-key="option-ielts">IELTS Intensive</option>
+                                <option value="business" data-key="option-business">Business English</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="applyMessage" data-key="form-message">Additional Information</label>
+                        <textarea id="applyMessage" name="message" rows="4" placeholder="Tell us about your English background, goals, and any questions..."></textarea>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="submit-button" id="applySubmitBtn">
+                            <span data-key="btn-apply">Submit Application</span>
+                        </button>
+                        
+                        <p class="form-note" data-key="form-note">
+                            Our advisor will contact you within 24 hours to schedule your placement test and consultation.
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <div class="footer-emblem">
+                    <div class="shield-shape small">
+                        <div class="eagle-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                    </div>
+                </div>
+                <h3>WUNDERKIND <span>LC</span></h3>
+                <p class="footer-tagline" data-key="footer-tagline">English Excellence Since 2009</p>
+            </div>
+            
+            <div class="footer-contact">
+                <h4 data-key="footer-contact">Contact Information</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Academic Street, Tashkent</p>
+                <p><i class="fas fa-phone"></i> +998 71 123 4567</p>
+                <p><i class="fas fa-envelope"></i> info@wunderkindlc.uz</p>
+            </div>
+            
+            <div class="footer-hours">
+                <h4 data-key="footer-hours">Operating Hours</h4>
+                <p><span data-key="hours-weekdays">Weekdays:</span> 8:00 AM - 9:00 PM</p>
+                <p><span data-key="hours-saturday">Saturday:</span> 9:00 AM - 6:00 PM</p>
+                <p><span data-key="hours-sunday">Sunday:</span> 10:00 AM - 4:00 PM</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 WUNDERKIND Learning Center. <span data-key="footer-rights">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="login" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 data-key="modal-login">Portal Login</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="login-options">
+                    <button class="login-option active" data-portal="student">
+                        <i class="fas fa-user-graduate"></i>
+                        <span data-key="login-student">Student Portal</span>
+                    </button>
+                    <button class="login-option" data-portal="teacher">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <span data-key="login-teacher">Teacher Panel</span>
+                    </button>
+                    <button class="login-option" data-portal="parent">
+                        <i class="fas fa-users"></i>
+                        <span data-key="login-parent">Parent View</span>
+                    </button>
+                </div>
+                
+                <form id="loginForm" class="login-form" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="login-email" data-key="form-username">Username/Email</label>
+                        <input type="text" id="login-email" name="email" required placeholder="student@wunderkind.uz">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="login-password" data-key="form-password">Password</label>
+                        <input type="password" id="login-password" name="password" required placeholder="••••••••">
+                    </div>
+                    
+                    <button type="submit" class="login-button" data-key="btn-login">Login to Portal</button>
+                </form>
+                
+                <p class="login-note" data-key="login-note">Access restricted to registered students, teachers, and parents.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="lang.js"></script>
+    <script src="auth.js"></script>
+    
+    <!-- Custom Cursor Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cursor = document.createElement('div');
+            cursor.classList.add('custom-cursor');
+            document.body.appendChild(cursor);
+
+            // Optional sparkle trail
+            const createSparkle = (x, y) => {
+                const sparkle = document.createElement('div');
+                sparkle.classList.add('cursor-sparkle');
+                sparkle.style.left = `${x}px`;
+                sparkle.style.top = `${y}px`;
+                sparkle.style.setProperty('--tx', `${Math.random() * 40 - 20}px`);
+                sparkle.style.setProperty('--ty', `${Math.random() * 40 - 20}px`);
+                document.body.appendChild(sparkle);
+                setTimeout(() => sparkle.remove(), 600);
+            };
+
+            document.addEventListener('mousemove', e => {
+                cursor.style.left = `${e.clientX}px`;
+                cursor.style.top = `${e.clientY}px`;
+                if (Math.random() < 0.1) createSparkle(e.clientX, e.clientY);
+            });
+
+            // Hover effect on interactive elements
+            document.querySelectorAll('a, button, .nav-link, .cta-button, .btn-login, .lang-btn, .tab-btn, .login-option, .course-apply-btn').forEach(el => {
+                el.addEventListener('mouseenter', () => cursor.classList.add(el.tagName === 'BUTTON' || el.classList.contains('cta-button', 'btn-login') ? 'hover-btn' : 'hover-link'));
+                el.addEventListener('mouseleave', () => cursor.classList.remove('hover-link', 'hover-btn'));
+            });
+
+            // Auto dark mode on dark sections
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) cursor.classList.add('dark-mode');
+                    else cursor.classList.remove('dark-mode');
+                });
+            }, { threshold: 0.3 });
+
+            document.querySelectorAll('.hero-section, .main-footer').forEach(sec => observer.observe(sec));
+        });
+    </script>
+
+    <!-- Script to open login modal when clicking the Login button -->
+    <script>
+        const openLoginBtn = document.getElementById('openLoginModal');
+        const modal = document.getElementById('login');
+        const closeBtn = document.querySelector('.modal-close');
+
+        if (openLoginBtn) {
+            openLoginBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            });
+        }
+
+        if (closeBtn) {
+            closeBtn.addEventListener('click', function() {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+        }
+
+        // Close modal when clicking outside
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+    </script>
+
+    <!-- Switch between login and account creation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const switchToLogin = document.getElementById('switchToLogin');
+            const loginModal = document.getElementById('login');
+            
+            if (switchToLogin && loginModal) {
+                switchToLogin.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    
+                    // Close any open modals
+                    if (loginModal.style.display === 'flex') {
+                        loginModal.style.display = 'none';
+                        document.body.style.overflow = 'auto';
+                    }
+                    
+                    // Open login modal
+                    setTimeout(() => {
+                        loginModal.style.display = 'flex';
+                        document.body.style.overflow = 'hidden';
+                    }, 300);
+                });
+            }
+        });
+    </script>
+
+    <!-- Course Apply Buttons -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Course apply buttons
+            document.querySelectorAll('.course-apply-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const course = btn.dataset.course;
+                    const courseSelect = document.getElementById('applyCourse');
+                    
+                    // Set the course in the form
+                    if (courseSelect) {
+                        courseSelect.value = course;
+                    }
+                    
+                    // Scroll to application form
+                    document.getElementById('application').scrollIntoView({ 
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                });
+            });
+            
+            // Hero CTA button
+            document.getElementById('startJourneyBtn')?.addEventListener('click', () => {
+                document.getElementById('application').scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            });
+        });
+    </script>
+
+    <!-- Debug Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Show debug button in development
+            const debugBtn = document.getElementById('debugButton');
+            if (debugBtn && window.location.hostname === 'localhost') {
+                debugBtn.style.display = 'block';
+                
+                debugBtn.addEventListener('click', () => {
+                    const fields = ['applyName', 'applyEmail', 'applyPhone', 'applyCourse', 'applyMessage'];
+                    const data = {};
+                    
+                    fields.forEach(id => {
+                        const element = document.getElementById(id);
+                        data[id] = {
+                            exists: !!element,
+                            value: element ? element.value : 'NOT FOUND',
+                            type: element ? element.type : 'N/A'
+                        };
+                    });
+                    
+                    console.log('🔍 FORM DEBUG:', data);
+                    alert('Check console for form debug info');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+

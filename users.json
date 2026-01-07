@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": 1766297203509,
+      "name": "Alex Johnson",
+      "email": "alex@example.com",
+      "password": "$2a$10$UjGwIa8NdCaC.Q1hmNH.6OuvPUN2jUFJgJi1jDUpioj1jsYjnplZ2",
+      "createdAt": "2025-12-21T06:06:43.509Z",
+      "role": "student",
+      "active": true
+    },
+    {
+      "id": 1766343774516,
+      "name": "hi",
+      "email": "alxe@example.com",
+      "password": "$2a$10$aNBAJuXEaDNfwPIYJK4/vOwQpX8th3E9i5ug1U8FjqYqZkXWMs5Gi",
+      "createdAt": "2025-12-21T19:02:54.516Z",
+      "role": "student",
+      "active": true
+    },
+    {
+      "id": 1766345924333,
+      "name": "testuser",
+      "email": "test@example.com",
+      "password": "$2a$10$R7pasInkRznTSnyt9LiLAe7CR32q1njSCQ3nZ5zYrJFxK3qWK4klK",
+      "createdAt": "2025-12-21T19:38:44.333Z",
+      "role": "student",
+      "active": true
+    },
+    {
+      "id": 1766374615142,
+      "name": "werty",
+      "email": "werty@gmail.com",
+      "password": "$2a$10$SmBQuyqKfKGmFTRTQQex8.rGqmFNcNxxsiuhzlHK9IiiRBDVl61aS",
+      "createdAt": "2025-12-22T03:36:55.142Z",
+      "role": "student",
+      "active": true
+    },
+    {
+      "id": 1766383905747,
+      "name": "maxmudov s",
+      "email": "tes@example.com",
+      "password": "$2a$10$f2t4N3xxXufoPyCN.VpFPurJ0vo1WDEBAH2GoDO76pIsoTF2WVDVa",
+      "createdAt": "2025-12-22T06:11:45.747Z",
+      "role": "student",
+      "active": true
+    },
+    {
+      "id": 1766771251657,
+      "name": "Test User",
+      "email": "test7237@test.com",
+      "password": "$2a$10$ylGVh2/5.kuYNzMe377MXOWDKGmPco1EvwbnFtK8xzsjMEJfmVply",
+      "createdAt": "2025-12-26T17:47:31.657Z",
+      "role": "student",
+      "level": "A1",
+      "active": true
+    }
+  ]
+}
